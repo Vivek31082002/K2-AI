@@ -1,0 +1,91 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+backend/.env
+backend/.env.local
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# ML Models and Data
+*.pkl
+*.joblib
+*.h5
+*.ckpt
+*.pt
+*.pth
+data/
+*.csv
+*.json
+!requirements/*.txt
+!Schema/*.txt
+!*.example.json
+
+# Outputs and Logs
+outputs/
+logs/
+*.log
+*.log.*
+
+# Uploads
+uploads/
+temp/
+tmp/
+
+# Testing
+coverage/
+.nyc_output/
+.pytest_cache/
+.tox/
+.hypothesis/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Documentation builds
+docs/_build/
+site/
